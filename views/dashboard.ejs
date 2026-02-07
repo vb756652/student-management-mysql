@@ -1,0 +1,7 @@
+<h2>Student Dashboard</h2>
+<a href="/add">Add Student</a>
+<ul>
+<% students.forEach(s => { %>
+  <li><%= s.name %> - <%= s.course %></li>
+<% }) %>
+</ul>
